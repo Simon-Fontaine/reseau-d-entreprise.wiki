@@ -7,5 +7,4 @@ Ce document décrit la topologie du réseaux
 
 ## Architecture Réseau Logique : 
 
-
-<img alt="SemaineLogique" src="https://github.com/user-attachments/assets/b81862d1-5cca-42ad-ba1d-47cf6af1d404" />
+<img alt="schemaLogique" src="https://github.com/user-attachments/assets/1ab69313-7d7e-49e9-96ea-5a1f91256e0a" />
