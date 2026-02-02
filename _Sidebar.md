@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Suivi de projet](Suivi-de-projet)
+- Colaboration avec les autres groupes
 
 ---
 
