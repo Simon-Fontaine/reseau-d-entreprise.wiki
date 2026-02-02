@@ -1,17 +1,17 @@
 # Lundi 02/02
 
-* Partage un /8 en /9 chacun communiquant avec l'ipsec.
+* Nos deux groupes ont décidé de partager un /8 en /9, chacun communiquant avec l'ipsec.
 
-* Ils sont entrains de mettre en place leur proxmox.
+* Le groupe B était entrain de mettre en place leur proxmox durant la réunion.
 
-* Ils ont pas de vpn.
+* Ils n'ont pas encore de vpn.
 
-* Les deux groupes ont Trois serveur.
+* Nos deux groupes ont chacun trois serveur.
 
-* Backup de bd croisée.
+* Nous allons croiser les backup de DB entre les groupes pour renforcer la redondance.
 
-* On est d'accord de faire les renions tous les jours.
+* On s'est mit d'accord de faire les réunions tous les jours à 16h.
 
-* Nous resseaux sont plus ou moins similaire.
+* Nos schémas réseaux sont plus ou moins similaires; facilitant la collaboration.
 
-* Eux ils utiliser loki/libremns/zabbix pour le monitoring alors que nous on utilise Zabbix.
+* Ils comptent utiliser loki/libremns/zabbix pour le monitoring, nous utiliserons Zabbix.
