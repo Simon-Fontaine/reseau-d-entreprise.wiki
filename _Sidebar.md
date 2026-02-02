@@ -1,5 +1,4 @@
 ## Rapport du Projet de Réseau d'Entreprise  
-### du Groupe B
 
 - [Home](Home)
 - [Suivi de projet](Suivi-de-projet)
