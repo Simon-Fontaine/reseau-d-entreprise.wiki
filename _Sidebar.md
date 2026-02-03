@@ -20,7 +20,7 @@
 ## 2. Infrastructure
 - [Topologie Réseaux et Plan d'adressage](Topologie-Réseaux)
 - [PfSense](PfSense)
-- [Liaison inter-site](Liaison-inter-site)
+- [Certificats et sécurité](certificats-et-sécurité)
 
 ---
 
