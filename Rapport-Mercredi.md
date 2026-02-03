@@ -1,5 +1,11 @@
 ## 1) Objectif de la journée
 
+- Mettre des règles correct au pfsense
+- Finir AD
+- Mise en place de zabbix
+- Mise en place du script d'automatisation
+- Réalisation de documentation
+
 ## 2) Travaux réalisés 
 
 ## 3) Choix techniques et évolutions notables
