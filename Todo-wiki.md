@@ -1,26 +1,48 @@
+# TODO – Wiki du Projet Réseau d’Entreprise
 
-# TODO – Responsable Infrastructure / Suivi (Monitoring Zabbix)
+## Navigation générale
 
-## Tâches principales
-
-* [ ] Vérifier que chaque nouvelle machine créée sur **Proxmox** est automatiquement ou manuellement ajoutée dans **Zabbix**
-
-  * [ ] Vérifier la configuration du Zabbix Agent sur la machine
-  * [ ] Vérifier l’état *Up* dans le Dashboard Zabbix
-  * [ ] Associer le bon template Zabbix (Linux / Windows / Réseau)
-
-* [ ] Exporter un **rapport hebdomadaire des performances**
-
-  * [ ] CPU et RAM
-  * [ ] Occupation des disques
-  * [ ] Disponibilité des services critiques
-  * [ ] Liste des alertes déclenchées
-  * [ ] Ajouter le rapport au **dossier final du projet**
+* [X] **Home** ()
+* [ ] **Suivi de projet**
+* [ ] **Collaboration avec les autres groupes**
 
 ---
 
-## Rappels de suivi
+## 1. Rapport journalier
 
-* [ ] Vérifier quotidiennement le tableau de bord Zabbix
-* [ ] Contrôler les triggers en état *High* ou *Disaster*
-* [ ] Mettre à jour la documentation de monitoring si modification
+* [X] **rapport du Lundi**
+* [ ] **rapport du Mardi**
+* [ ] **rapport du Mercredi**
+* [ ] **rapport du Jeudi**
+* [ ] **rapport du Vendredi**
+
+---
+
+## 2. Infrastructure
+
+* [ ] Finaliser la **Topologie Réseaux et Plan d’adressage**
+* [ ] Documenter la configuration **pfSense**
+* [ ] Documenter la **liaison inter-site**
+
+---
+
+## 3. Active Directory
+
+* [ ] Rédiger la **documentation Active Directory**
+* [ ] Vérifier la cohérence avec l’infrastructure existante
+
+---
+
+## 4. Monitoring
+
+* [ ] Rédiger la **documentation Monitoring (Zabbix)**
+* [ ] Ajouter les captures d’écran requises
+* [ ] Vérifier les seuils et triggers configurés
+
+---
+
+## 5. Web et Proxy
+
+* [ ] Rédiger la **documentation Web et Proxy**
+* [ ] Vérifier l’accès via le proxy
+* [ ] Tester le HTTPS et les certificats
