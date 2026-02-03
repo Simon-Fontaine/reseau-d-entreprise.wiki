@@ -39,6 +39,6 @@ Nous sommes un groupe de 13 pour l'entreprise **advancedyapping**
 
 
 ### **Horaires de réunions :**
-**Matin (9h00) :** Réunion pour définir ce qui doit être fait.
-**Intergroupes (16h00) :** Réunion quotidienne avec l'autre groupe pour la collaboration.
-**Soir (16h45) :** Débriefing interne et finalisation du rapport quotidien.
+- **Matin (9h00) :** Réunion pour définir ce qui doit être fait.
+* **Intergroupes (16h00) :** Réunion quotidienne avec l'autre groupe pour la collaboration.
+- **Soir (16h45) :** Débriefing interne et finalisation du rapport quotidien.
