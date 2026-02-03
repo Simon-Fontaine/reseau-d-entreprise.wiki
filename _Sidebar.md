@@ -16,8 +16,8 @@
 ---
 
 ## 2. Infrastructure
-- [Topologie Réseaux](Topologie-Réseaux)
-- [PfSense](PfSense)
+- [Topologie Réseaux et Plan d'adressage](Topologie-Réseaux)
+- [PFSense](PfSense)
 - [Liaison inter-site](Liaison-inter-site)
 
 ---
