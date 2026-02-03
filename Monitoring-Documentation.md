@@ -11,7 +11,7 @@ Nous avons choisi **Zabbix** pour sa flexibilité et sa capacité à centraliser
   Installé sur une machine virtuelle dédiée (Debian/Ubuntu) via **Proxmox**.
 
 * **Base de données**
-  MySQL ou PostgreSQL pour le stockage des historiques de logs et de performance.
+PostgreSQL pour le stockage des historiques de logs et de performance.
 
 * **Interface Web**
   Accessible via le Reverse Proxy avec un certificat SSL valide.
@@ -23,7 +23,7 @@ Nous avons choisi **Zabbix** pour sa flexibilité et sa capacité à centraliser
 Le monitoring s’articule autour des points critiques suivants :
 
 * **Disponibilité (ICMP)**
-  Vérification de l’état *Up / Down* de toutes les machines (Firewall, DC, Web, Mail).
+  Vérification de l’état *Up / Down* de toutes les machines (Firewall, DC, Web).
 
 * **Ressources systèmes**
 
