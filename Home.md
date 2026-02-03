@@ -8,51 +8,17 @@ L'entreprise doit disposer d'un portail web fonctionnel présentant ses formateu
 
 # Membres du groupe et rôles
 
-Le document impose une structure organisationnelle précise où chaque étudiant doit être responsable d'au moins une tâche. Voici la liste des rôles à attribuer au sein de votre société :
 
-### Direction et Coordination
-
-* 
-**Coordinateur de projet :** Supervise l'ensemble des tâches, veille au bon déroulement du projet et assure la communication interne.
-
-
-* 
-**Assistant coordinateur :** Assiste le coordinateur dans ses fonctions.
-
-
-* 
-**Gestionnaire du temps / TimeSheet :** Rappelle les délais planifiés et s'assure que chaque membre complète quotidiennement son suivi d'activité (TimeSheet) pour l'évaluation individuelle.
-
-
-
-### Responsabilités Techniques
-
-* 
-**Responsable Sécurité :** Supervise les Firewalls, le VPN, l'Anti-Virus et la sécurisation globale du réseau.
-
-
-* 
-**Responsable Ressources informatiques :** En charge de l'installation des serveurs (LDAP/AD, politiques de groupe, partage de fichiers).
-
-
-* 
-**Responsable Mail :** Gère l'infrastructure de messagerie (SMTP, relais, antispam).
-
-
-* 
-**Responsable des services Internet :** S'occupe de la visibilité externe de l'entreprise (site web, DNS externe).
-
-
-
-### Communication et Documentation
-
-* 
-**Responsable des Rapports et du Suivi :** Compile les notes quotidiennes, vérifie que chaque tâche est documentée et rédige l'état des lieux chaque soir à 18h.
-
-
-* 
-**Responsable Collaboration intergroupes :** Assure la liaison avec les autres sociétés de la multinationale pour l'interconnexion des sites.
-
-
-* 
-**Responsable « Photos » :** Illustre le rapport final et les activités du groupe par des visuels.
+| Rôle | Étudiant(s) Responsable(s) |
+| :--- | :--- |
+| **Coordinateur de projet** | [cite_start]Preat Thomas [cite: 363, 364] |
+| **Assistant coordinateur de projet** | [cite_start]Girboux Thomas [cite: 365, 366] |
+| **Responsable sécurité** | [cite_start]PA, Mertens Théo, Sabaceag Denis, Ladrière Guillaume [cite: 368, 369] |
+| **Responsable services web** | [cite_start]Preat Thomas, Fontaine Simon, Patureau Bastien, Valcke Tristan [cite: 370, 371] |
+| **Responsable infrastructure** | [cite_start]Girboux Thomas, Sabaceag Denis, Arnaud Roquet, Delime Thibault, Ladrière Guillaume, Nzeyimana Akbar [cite: 372, 373] |
+| **Responsable rapports** | [cite_start]Amory Hippolyte, Valcke Tristan, Mertens Théo, Nzeyimana Akbar, Ladrière Guillaume [cite: 374, 375] |
+| **Responsable ressources informatique** | [cite_start]Arnaud Roquet, PA, Girboux Thomas, Delime Thibault [cite: 376, 378] |
+| **Gestionnaire du temps/tâches** | [cite_start]Arnaud Roquet, Delime Thibault [cite: 378, 379] |
+| **Responsable communication intergroupes** | [cite_start]Preat Thomas, Girboux Thomas [cite: 380, 381] |
+| **Responsable du suivi (états des lieux)** | [cite_start]Amory Hippolyte, Valcke Tristan, Nzeyimana Akbar, Ladrière Guillaume [cite: 382, 383] |
+| **Responsable photos (+ docu)** | [cite_start]Girboux Thomas, Valcke Tristan, Amory Hippolyte, Nzeyimana Akbar [cite: 385, 386] |
