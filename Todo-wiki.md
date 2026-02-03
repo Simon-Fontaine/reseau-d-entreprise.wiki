@@ -2,42 +2,39 @@
 
 ## Navigation générale
 
-* [X] **Home** ()
-* [ ] **Suivi de projet**
-* [ ] **Collaboration avec les autres groupes**
+* [X] **Home** (A vérifier)
+* [X] **Suivi de projet** (A vérifier)
+* [ ] **Collaboration avec les autres groupes** (Completer les autres jours)
 
 ---
 
 ## 1. Rapport journalier
 
-* [X] **rapport du Lundi**
-* [ ] **rapport du Mardi**
-* [ ] **rapport du Mercredi**
-* [ ] **rapport du Jeudi**
-* [ ] **rapport du Vendredi**
+* [X] **rapport du Lundi** (A vérifier)
+* [ ] **rapport du Mardi** (A continuer et vérifier)
+* [ ] **rapport du Mercredi** (A faire et vérifier)
+* [ ] **rapport du Jeudi** (A faire et vérifier)
+* [ ] **rapport du Vendredi** (A faire et vérifier)
 
 ---
 
 ## 2. Infrastructure
 
-* [ ] Finaliser la **Topologie Réseaux et Plan d’adressage**
-* [ ] Documenter la configuration **pfSense**
-* [ ] Documenter la **liaison inter-site**
+* [ ] **Topologie Réseaux et Plan d’adressage** (Faire plan d'adressage)
+* [ ] **pfSense** (a faire)
+* [ ] **liaison inter-site** ( a faire)
 
 ---
 
 ## 3. Active Directory
 
-* [ ] Rédiger la **documentation Active Directory**
-* [ ] Vérifier la cohérence avec l’infrastructure existante
+* [ ] **documentation Active Directory** (Faire)
 
 ---
 
 ## 4. Monitoring
 
-* [ ] Rédiger la **documentation Monitoring (Zabbix)**
-* [ ] Ajouter les captures d’écran requises
-* [ ] Vérifier les seuils et triggers configurés
+* [ ] **documentation Monitoring (Zabbix)** ( Commencer et a finir)
 
 ---
 
