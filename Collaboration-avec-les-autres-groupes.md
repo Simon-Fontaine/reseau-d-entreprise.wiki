@@ -1,6 +1,6 @@
 # Lundi 02/02
 
-* Nos deux groupes ont décidé de partager un /8 en /9, chacun communiquant avec l'ipsec.
+* Nos deux groupes ont décidé de partager un /8 en /9, chacun communiquant avec l'IPsec.
 
 * Le groupe B était entrain de mettre en place leur proxmox durant la réunion.
 
@@ -18,9 +18,9 @@
 
 # Mardi 03/02
 
-* Auhjourd'hui on c'est aider a mettre en place le vpn.
+Les échanges durant la réunion ont été plus légers aujourd'hui, nous sommes surtout repassé sur ce que nous avons fait aujourd'hui.
 
-* On c'est echanger des infos pour mettre en place l'ipsec.
+Nous avons collaboré de manière plus étroite tout au long de l'après-midi, notamment pour l'aide commune de la mise en place du vpn, mais également pour les échanges d'informations concernant le setup de l'IPsec, qui sera plus approfondi demain. 
 
 # Mercredi 04/02
 
