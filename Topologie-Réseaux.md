@@ -4,46 +4,8 @@
 
 <img alt="SchemaPhysique" src="https://github.com/user-attachments/assets/e7ccb819-b0fa-4540-a7ff-887e15bee6ff" />
 
-
-### 1. La Bordure et la Sécurité (Internet)
-
-
-Au centre-droit du schéma physique, on trouve l'accès vers l'extérieur :
-
-- **Le Globe** : Représente Internet.
-- **Le Routeur** : Il fait le lien entre votre réseau interne et le monde extérieur.
-- **Le Pare-feu (Firewall) central (pfSense)** : C'est le cœur de la sécurité. Tout le trafic entre les différentes zones (DMZ, réseau local, serveurs) passe par lui pour être filtré.
-
-### 2. L'Infrastructure de Virtualisation (Proxmox)
-Sur la gauche, on voit la partie "Serveurs" :
-
-- **Proxmox 1 & 2** : Ce sont vos hyperviseurs physiques qui hébergent les machines virtuelles (VM).
-- **Segmentation** : On note une segmentation par zones pour le management (MGM), les services exposés (DMZ), les applications (Server) et les données (Database).
-- **Reverse Proxy + DNS Externe** : Situé en haut à gauche, il sert de point d'entrée pour les requêtes venant d'internet, les dirigeant vers les bons services internes.
-
-### 3. Le Réseau Local (LAN)
-En bas à droite, on voit le réseau utilisateur :
-
-- Un switch distribue la connexion à plusieurs postes de travail (PC).
-- Ce réseau est relié au pare-feu central, permettant de contrôler précisément l'accès aux serveurs ou à internet selon le département.
-
 ## Schéma Réseau Logique
 <img alt="schemaLogique" src="https://github.com/user-attachments/assets/ed267f21-a9cb-4d73-910c-6cfb284dd283" />
-
-
-
-### 1. Cœur de Réseau et Sécurité
-Le centre de l'architecture repose sur une pile de sécurité et de routage :
-
-- **Pare-feu pfSense** : Gère la sécurité périmétrale et le routage entre les différents réseaux.
-- **Commutateur de distribution** : Fait le pont entre le pare-feu et les switchs d'accès (MGM, SERVER, LAN).
-- **Segmentation par VLANs** : Les réseaux sont numérotés pour isoler les flux critiques des flux utilisateurs.
-
-### 2. Infrastructure de Virtualisation et Stockage
-
-- **Proxmox 1 & 2** : Reliés aux switchs MGM et SERVER pour assurer les services d'annuaire et de mail.
-- **Lien MIG (Migration)** : Un câble direct relie les deux nœuds pour la réplication ou la migration à chaud des VM sans encombrer le réseau de production.
-- **TrueNAS** : Serveur de stockage centralisé (NFS/iSCSI) pour les images et disques virtuels, relié au réseau de management.
 
 ## Plan d'Adressage IP
 
