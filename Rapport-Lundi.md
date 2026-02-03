@@ -16,10 +16,14 @@ Architecture : la topologie réseau et la séparation des rôles (accès, routag
 Accès distant : le choix de mettre en place le VPN dès maintenant permet de sécuriser l'administration et d'éviter des manipulations "en clair" pendant la suite du déploiement
 Stabilité Internet : la correction liée à l'IP publique vise à réduire les interruptions de service (accès externe/VPN/tests) et à fiabiliser les prochaines étapes
 ## 4) Livrables produits / mis à jour (avec emplacement)
+
 Charte :
 [charte.pdf](https://github.com/user-attachments/files/25040678/charteGroupeA.pdf)
+
+
 Schéma réseau physique: 
 <img width="1086" height="713" alt="Capture d’écran du 2026-02-03 10-08-27" src="https://github.com/user-attachments/assets/17d28fcc-f1d2-4af8-bf54-8e3bb3a07750" />
+
 Schéma réseau logique: 
 <img width="712" height="620" alt="Capture d’écran du 2026-02-03 10-09-46" src="https://github.com/user-attachments/assets/0730de07-993c-4e16-b6ba-b15cdf320aa8" />
 Notes de configuration (switch/routeur/VPN/Proxmox): [config]
