@@ -11,6 +11,7 @@ La charte de groupe a été élaborée afin de définir un cadre clair pour l’
 
 Afin d’assurer un suivi rigoureux des activités réalisées, un fichier Excel sera utilisé pour l’encodage et la remise des temps de travail.  
 Cet outil permet une gestion simple et centralisée des heures prestées par chaque membre du groupe.
+https://docs.google.com/spreadsheets/d/1_yRYkfPw2XzDxJO3wPTsIxyGfoxOI_Ixg9Iw655qVXQ/edit?gid=955773884#gid=955773884
 
 GitHub est utilisé comme plateforme principale pour la réalisation du rapport et de la documentation du projet. Il facilite le travail collaboratif, le versionnage des fichiers et la centralisation de l’ensemble des ressources.
 
