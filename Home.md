@@ -1,6 +1,6 @@
 # Présentation du projet
 
-Ce projet d'une semaine consiste à concevoir, installer, configurer et sécuriser l'infrastructure réseau et système d'une entreprise fictive spécialisée dans les formations en ligne. L'objectif principal est de mettre en pratique des notions avancées d'administration réseau et de sécurité avant le départ en stage.
+Ce projet d'une semaine consiste à concevoir, installer, configurer et sécuriser l'infrastructure réseau et système d'une entreprise spécialisée dans les formations en ligne nommé **advancedyapping**. L'objectif principal est de mettre en pratique des notions avancées d'administration réseau et de sécurité avant le départ en stage.
 
 L'entreprise doit disposer d'un portail web fonctionnel présentant ses formateurs et ses cours, tout en assurant une connectivité sécurisée entre ses différents sites (sociétés A, B, C et D) qui font partie d'une même multinationale. L'infrastructure repose sur la virtualisation via **Proxmox** et doit intégrer des services essentiels tels qu'un annuaire LDAP/AD, un serveur mail, un pare-feu, et des outils de monitoring.
 
