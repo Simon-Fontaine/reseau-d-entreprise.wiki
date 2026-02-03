@@ -10,7 +10,7 @@
 - Mise en place du pfsense avec des regles ani to ani
 - Configuration du AD
 - Très bon avancement du web
-- Installation du AD et début des configurations
+- Installation du AD et début des configurations de windows server
 
 ## 3) Choix techniques et évolutions notables
 
