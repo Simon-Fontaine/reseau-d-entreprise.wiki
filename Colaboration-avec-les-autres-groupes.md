@@ -1,0 +1,1 @@
+Quand nous recontrons des problemes, nous allons voir les autres groupes afin de resoudre le probleme
