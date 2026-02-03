@@ -1,1 +1,3 @@
-Lien vers le gestionnaire de temps
+# Lien vers le gestionnaire de temps
+
+# Charte : 
