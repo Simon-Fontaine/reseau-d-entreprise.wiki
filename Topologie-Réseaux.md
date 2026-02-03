@@ -52,9 +52,6 @@ Le centre de l'architecture repose sur une pile de sécurité et de routage :
 * **Utilisateurs :** MARKET (100), DEV (110), ADMIN (120), FORMATEUR (130), COMPTABLE (140), GUEST (150).
 
 
-
----
-
 ## 2. Infrastructure de Virtualisation et Stockage
 
 On voit ici comment la haute disponibilité et le stockage sont physiquement organisés :
