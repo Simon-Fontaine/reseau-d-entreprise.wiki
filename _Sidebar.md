@@ -7,36 +7,11 @@
 ---
 
 ## 1. Rapport journalier
-
-### Lundi
-- Tâches réalisées :
-- Problèmes rencontrés :
-- Solutions mises en place :
-- Travail prévu pour le lendemain :
-
-### Mardi
-- Tâches réalisées :
-- Problèmes rencontrés :
-- Solutions mises en place :
-- Travail prévu pour le lendemain :
-
-### Mercredi
-- Tâches réalisées :
-- Problèmes rencontrés :
-- Solutions mises en place :
-- Travail prévu pour le lendemain :
-
-### Jeudi
-- Tâches réalisées :
-- Problèmes rencontrés :
-- Solutions mises en place :
-- Travail prévu pour le lendemain :
-
-### Vendredi
-- Tâches réalisées :
-- Problèmes rencontrés :
-- Solutions mises en place :
-- Bilan de la semaine :
+- [Lundi](Rapport-Lundi)
+- [Mardi](Rapport-Mardi)
+- [Mercredi](Rapport-Mercredi)
+- [Jeudi](Rapport-Jeudi)
+- [Vendredi](Rapport-Vendredi)
 
 ---
 
