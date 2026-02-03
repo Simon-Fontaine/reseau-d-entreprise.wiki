@@ -1,5 +1,8 @@
 ## 1) Objectif de la journée
 
+- Finition de l'infrastructure
+- Rédaction du rapport finalisée
+
 ## 2) Travaux réalisés 
 
 ## 3) Choix techniques et évolutions notables
