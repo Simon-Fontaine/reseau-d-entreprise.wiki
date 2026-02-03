@@ -16,21 +16,21 @@
 ---
 
 ## 2. Infrastructure
-1. [Topologie Réseaux](Topologie-Réseaux)
-2. [PfSense](PfSense)
-3. [Liaison inter-site](Liaison-inter-site)
+- [Topologie Réseaux](Topologie-Réseaux)
+- [PfSense](PfSense)
+- [Liaison inter-site](Liaison-inter-site)
 
 ---
 
 ## 3. Active Directory
-1. [Documentation](AD-Documentation)
+- [Documentation](AD-Documentation)
 
 ---
 
 ## 4. Monitoring
-1. [Documentation](Monitoring-Documentation)
+- [Documentation](Monitoring-Documentation)
 
 ---
 
 ## 5. WEB et Proxy
-1. [Documentation](Web-Proxy)
+- [Documentation](Web-Proxy)
