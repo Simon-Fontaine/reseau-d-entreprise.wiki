@@ -23,3 +23,36 @@ Nous sommes un groupe de 13 pour l'entreprise **advancedyapping**
 | **Responsable communication intergroupes** | Preat Thomas, Girboux Thomas  |
 | **Responsable du suivi (états des lieux)** | Amory Hippolyte, Valcke Tristan, Nzeyimana Akbar, Ladrière Guillaume |
 | **Responsable photos (+ docu)** | Girboux Thomas, Valcke Tristan, Amory Hippolyte, Nzeyimana Akbar |
+
+### Rappel des outils et réunions
+
+* **Plateformes :**
+* 
+**Communication interne :** Discord.
+
+
+* 
+**Documentation et gestion de projet :** GitHub.
+
+
+* 
+**Gestionnaire de temps :** Excel.
+
+
+* 
+**Échange avec les professeurs :** Email / Teams.
+
+
+
+
+* **Horaires de réunions :**
+* 
+**Matin (9h00) :** Réunion pour définir ce qui doit être fait.
+
+
+* 
+**Intergroupes (16h00) :** Réunion quotidienne avec l'autre groupe pour la collaboration.
+
+
+* 
+**Soir (16h45) :** Débriefing interne et finalisation du rapport quotidien.
