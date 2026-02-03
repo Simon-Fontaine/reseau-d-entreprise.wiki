@@ -1,38 +1,48 @@
-- [Todo Wiki](Todo-wiki)
+A# TODO – Wiki
 
-## Rapport du Projet de Réseau d'Entreprise  
+## Navigation générale
 
-- [Home](Home)
-- [Suivi de projet](Suivi-de-projet)
-- [Collaboration avec les autres groupes](Collaboration-avec-les-autres-groupes)
+* [X] **Home** ()
+* [X] **Suivi de projet**
+* [ ] **Collaboration avec les autres groupes**
 
 ---
 
 ## 1. Rapport journalier
-- [Lundi](Rapport-Lundi)
-- [Mardi](Rapport-Mardi)
-- [Mercredi](Rapport-Mercredi)
-- [Jeudi](Rapport-Jeudi)
-- [Vendredi](Rapport-Vendredi)
+
+* [ ] Compléter le **rapport du Lundi**
+* [ ] Compléter le **rapport du Mardi**
+* [ ] Compléter le **rapport du Mercredi**
+* [ ] Compléter le **rapport du Jeudi**
+* [ ] Compléter le **rapport du Vendredi**
 
 ---
 
 ## 2. Infrastructure
-- [Topologie Réseaux et Plan d'adressage](Topologie-Réseaux)
-- [PfSense](PfSense)
-- [Liaison inter-site](Liaison-inter-site)
+
+* [ ] Finaliser la **Topologie Réseaux et Plan d’adressage**
+* [ ] Documenter la configuration **pfSense**
+* [ ] Documenter la **liaison inter-site**
 
 ---
 
 ## 3. Active Directory
-- [Documentation](AD-Documentation)
+
+* [ ] Rédiger la **documentation Active Directory**
+* [ ] Vérifier la cohérence avec l’infrastructure existante
 
 ---
 
 ## 4. Monitoring
-- [Documentation](Monitoring-Documentation)
+
+* [ ] Rédiger la **documentation Monitoring (Zabbix)**
+* [ ] Ajouter les captures d’écran requises
+* [ ] Vérifier les seuils et triggers configurés
 
 ---
 
-## 5. WEB et Proxy
-- [Documentation](Web-Proxy)
+## 5. Web et Proxy
+
+* [ ] Rédiger la **documentation Web et Proxy**
+* [ ] Vérifier l’accès via le proxy
+* [ ] Tester le HTTPS et les certificats
