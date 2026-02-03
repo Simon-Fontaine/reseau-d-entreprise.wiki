@@ -22,7 +22,7 @@
 
 * [ ] **Topologie Réseaux et Plan d’adressage** (Faire plan d'adressage)
 * [ ] **pfSense** (a faire)
-* [ ] **liaison inter-site** ( a faire)
+* [ ] **Certificats et sécurité** ( a faire)
 
 ---
 
