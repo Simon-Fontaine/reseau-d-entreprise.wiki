@@ -25,6 +25,7 @@ Schéma réseau physique:
 <img width="1086" height="713" alt="Capture d’écran du 2026-02-03 10-08-27" src="https://github.com/user-attachments/assets/17d28fcc-f1d2-4af8-bf54-8e3bb3a07750" />
 
 Schéma réseau logique: 
+
 <img width="712" height="620" alt="Capture d’écran du 2026-02-03 10-09-46" src="https://github.com/user-attachments/assets/0730de07-993c-4e16-b6ba-b15cdf320aa8" />
 Notes de configuration (switch/routeur/VPN/Proxmox): [config]
 
