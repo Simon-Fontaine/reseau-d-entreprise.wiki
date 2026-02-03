@@ -2,7 +2,7 @@
 
 La charte de groupe a été élaborée afin de définir un cadre clair pour l’organisation du travail, la communication et la collaboration entre les membres du groupe tout au long du projet.
 
-👉 **Document de référence :**  
+**Document de référence :**  
 [Charte du groupe A](https://github.com/user-attachments/files/25039939/charteGroupeA.pdf)
 
 ---
@@ -28,3 +28,9 @@ Ces choix technologiques visent à garantir le développement d’une applicatio
 ---
 
 ## 4. Objectifs et rapport journalier
+
+- [Lundi – Rapport journalier](Rapport-Lundi)
+- [Mardi – Rapport journalier](Rapport-Mardi)
+- [Mercredi – Rapport journalier](Rapport-Mercredi)
+- [Jeudi – Rapport journalier](Rapport-Jeudi)
+- [Vendredi – Rapport journalier](Rapport-Vendredi)
