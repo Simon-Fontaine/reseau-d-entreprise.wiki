@@ -1,8 +1,4 @@
-Voici les deux points demandés, rédigés en me basant sur les directives et les rôles officiels décrits dans le document de votre projet "Réseau d'Entreprise 3TI 2025-2026".
-
----
-
-## # Présentation du projet
+# Présentation du projet
 
 Ce projet d'une semaine consiste à concevoir, installer, configurer et sécuriser l'infrastructure réseau et système d'une entreprise fictive spécialisée dans les **formations en ligne**. L'objectif principal est de mettre en pratique des notions avancées d'administration réseau et de sécurité avant le départ en stage.
 
@@ -60,9 +56,3 @@ Le document impose une structure organisationnelle précise où chaque étudiant
 
 * 
 **Responsable « Photos » :** Illustre le rapport final et les activités du groupe par des visuels.
-
-
-
----
-
-**Souhaitez-vous que je vous aide à rédiger la "Charte collective" qui doit être remise avant 10h le premier jour ?**
