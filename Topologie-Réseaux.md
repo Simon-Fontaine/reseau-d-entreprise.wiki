@@ -20,14 +20,6 @@ Sur la gauche, on voit la partie "Serveurs" :
 * **VLANs associés :** On note une segmentation par VLAN (MGM pour le management, DMZ pour les services exposés, Server pour les applications, et Database).
 * **Reverse Proxy + DNS Externe :** Situé en haut à gauche, il sert de "réceptionniste" pour les requêtes venant d'internet, les dirigeant vers les bons services internes.
 
-## 3. Segmentation par Switchs Virtuels (Bridges)
-
-Le schéma utilise des ponts réseau (Linux Bridges) nommés `vmbr` pour isoler les services :
-
-* **vmbr1 :** Semble lié au Reverse Proxy et à l'entrée du trafic externe.
-* **vmbr2 :** Connecte le Serveur Web (API) et fait le lien vers les bases de données.
-* **vmbr3 (Zone Sensible) :** On remarque un **deuxième pare-feu** entre `vmbr2` et `vmbr3`. Cela protège spécifiquement la **Base de Données**, le **Monitoring** et l'**AD (Active Directory)**. C'est une excellente pratique de "défense en profondeur".
-
 ## 4. Le Réseau Local (LAN)
 
 En bas à droite, on voit le réseau utilisateur :
