@@ -1,4 +1,3 @@
-je veux la todo pour ca hein
 - [Todo Wiki](Todo-wiki)
 
 ## Rapport du Projet de Réseau d'Entreprise  
