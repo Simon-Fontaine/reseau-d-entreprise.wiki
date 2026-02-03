@@ -31,8 +31,6 @@ En bas à droite, on voit le réseau utilisateur :
 
 <img alt="schemaLogique" src="https://github.com/user-attachments/assets/08101866-bf95-4ba0-b02a-a6017b72db53" />
 
-Voici l'analyse détaillée :
-
 ## 1. Cœur de Réseau et Sécurité
 
 Le centre de l'architecture repose sur une pile de sécurité et de routage :
