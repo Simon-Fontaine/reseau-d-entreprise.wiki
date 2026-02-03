@@ -29,3 +29,4 @@
 
 ## 5) Points de vigilance / incidents rencontrés
 
+Le VPN ne marchait pas sur eduroam donc nous avons du mettre en place un relais wifi pour pouvoir acceder à nos interfaces
