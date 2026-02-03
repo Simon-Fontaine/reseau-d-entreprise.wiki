@@ -15,3 +15,19 @@
 * Nos schémas réseaux sont plus ou moins similaires; facilitant la collaboration.
 
 * Ils comptent utiliser loki/libremns/zabbix pour le monitoring, nous utiliserons Zabbix.
+
+# Mardi 03/02
+
+*
+
+# Mercredi 04/02
+
+*
+
+# Jeudi 05/02
+
+*
+
+# Vendredi 06/02
+
+*
