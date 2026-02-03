@@ -27,7 +27,9 @@ Schéma réseau physique:
 Schéma réseau logique: 
 
 <img width="712" height="620" alt="Capture d’écran du 2026-02-03 10-09-46" src="https://github.com/user-attachments/assets/0730de07-993c-4e16-b6ba-b15cdf320aa8" />
-Notes de configuration (switch/routeur/VPN/Proxmox): [config]
+
+Notes de configuration (switch/routeur/VPN/Proxmox): 
+[config]
 
 ## 5) Points de vigilance / incidents rencontrés
 IP publique instable ("qui saute") : problème identifié reste à corriger.
