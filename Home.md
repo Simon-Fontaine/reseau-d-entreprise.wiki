@@ -6,7 +6,7 @@ L'entreprise doit disposer d'un portail web fonctionnel présentant ses formateu
 
 ---
 
-## # Membres du groupe et rôles
+# Membres du groupe et rôles
 
 Le document impose une structure organisationnelle précise où chaque étudiant doit être responsable d'au moins une tâche. Voici la liste des rôles à attribuer au sein de votre société :
 
