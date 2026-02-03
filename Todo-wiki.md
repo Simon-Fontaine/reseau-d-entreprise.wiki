@@ -11,7 +11,7 @@
 ## 1. Rapport journalier
 
 * [X] **rapport du Lundi** (A vérifier)
-* [ ] **rapport du Mardi** (A continuer et vérifier)
+* [X] **rapport du Mardi** (A continuer et vérifier)
 * [ ] **rapport du Mercredi** (A faire et vérifier)
 * [ ] **rapport du Jeudi** (A faire et vérifier)
 * [ ] **rapport du Vendredi** (A faire et vérifier)
