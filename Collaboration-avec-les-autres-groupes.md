@@ -18,7 +18,9 @@
 
 # Mardi 03/02
 
-*
+* Auhjourd'hui on c'est aider a mettre en place le vpn.
+
+* On c'est echanger des infos pour mettre en place l'ipsec.
 
 # Mercredi 04/02
 
