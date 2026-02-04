@@ -24,7 +24,7 @@ Nous avons collaboré de manière plus étroite tout au long de l'après-midi, n
 
 # Mercredi 04/02
 
-* Aujourd’hui, il n’y avait pas d’éléments majeurs à communiquer, les deux équipes étant principalement concentrée sur notre infrastructure interne.
+Aujourd’hui, il n’y avait pas d’éléments majeurs à communiquer, les deux équipes étant principalement concentrée sur notre infrastructure interne.
 
 # Jeudi 05/02
 
