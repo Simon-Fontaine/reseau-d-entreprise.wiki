@@ -3,7 +3,7 @@ link moi la page documentation AD
 ## 1) Objectif de la journée
 - Mettre des règles correctes au pfSense
 - Finir Active Directory  
-- Mise en place de Zabbix  
+- Mise en place de Graylog
 - Mise en place du script d’automatisation  
 - Réalisation de la documentation  
 - Mise en place du proxy  
