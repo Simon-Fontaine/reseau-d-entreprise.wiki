@@ -41,8 +41,6 @@ Ce plan d'adressage utilise une structure `10.VLAN.0.x` pour garantir une isolat
 | Équipement  | VLAN | Adresse IP   | Rôle                          |
 |-------------|------|--------------|-------------------------------|
 | AD-DC-01    | 20   | 10.20.0.10   | Contrôleur de Domaine & DNS Interne |
-| SRV-MAIL    | 20   | 10.20.0.20   | Serveur de messagerie (SMTP)  |
 | SRV-MONIT   | 20   | 10.20.0.50   | Zabbix & Syslog Centralisé    |
 | REV-PROXY   | 30   | 10.30.0.10   | Nginx/HAProxy (SSL/Portail)   |
 | SRV-WEB     | 30   | 10.30.0.20   | Portail de formation en ligne |
-| DB-SQL-01   | 40   | 10.40.0.10   | Base de données SQL           |
