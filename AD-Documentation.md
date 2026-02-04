@@ -13,7 +13,7 @@ On peut se connecter a au proxmox avec l'ip 10.0.10.100:8006
 - **Rôle :** Centraliser les utilisateurs et leurs droits.
 - **Outil phare :** Active Directory.
 - **Vocabulaire :** L'identifiant complet (le chemin).
-- `OU` : Un dossier.
+- Unité organisationnelle : Un dossier.
 - **Point clé :** Un seul mot de passe pour tous les services de l'entreprise.
 
 ---
