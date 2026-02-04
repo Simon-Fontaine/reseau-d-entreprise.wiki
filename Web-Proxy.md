@@ -22,6 +22,11 @@ Il contient :
 <img alt="image" src="https://github.com/user-attachments/assets/ca84bea2-abd1-48ab-b6ab-44518e215849" />
 <img alt="image" src="https://github.com/user-attachments/assets/0be6d2eb-0379-481b-b253-0255da2b3a94" />
 
+---
+
+
+Nous avons mis en place un Reverse Proxy
+
 
 
 
