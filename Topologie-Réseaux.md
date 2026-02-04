@@ -25,22 +25,22 @@ Ce plan d'adressage utilise une structure `10.VLAN.0.x` pour garantir une isolat
 
 | VLAN | Nom       | Réseau         | Passerelle (pfSense) | Usage                              |
 |------|-----------|----------------|---------------------|------------------------------------|
-| 10   | MGM       | 10.10.0.0/24   | 10.10.0.1           | Management (Proxmox, Switches)     |
-| 20   | SERVER    | 10.20.0.0/24   | 10.20.0.1           | AD, LDAP, DNS Interne        |
-| 30   | DMZ       | 10.30.0.0/24   | 10.30.0.1           | Reverse Proxy, Site Web, DNS Externe |
-| 40   | DATABASE  | 10.40.0.0/24   | 10.40.0.1           | Bases de données sécurisées        |
-| 100  | MARKET    | 10.100.0.0/24  | 10.100.0.1          | Département Marketing              |
-| 110  | DEV       | 10.110.0.0/24  | 10.110.0.1          | Département Développement          |
-| 120  | ADMIN     | 10.120.0.0/24  | 10.120.0.1          | Direction et Administration        |
-| 130  | FORMATEUR | 10.130.0.0/24  | 10.130.0.1          | Équipe pédagogique                 |
-| 140  | COMPTABLE | 10.140.0.0/24  | 10.140.0.1          | Comptabilité et Finance            |
-| 150  | GUEST     | 10.150.0.0/24  | 10.150.0.1          | Invités (Pas de dossier partagé)   |
+| 10   | MGM       | 10.0.10.0/24   | 10.0.10.1           | Management (Proxmox, Switches)     |
+| 20   | SERVER    | 10.0.20.0/24   | 10.0.20.1           | AD, LDAP, DNS Interne        |
+| 30   | DMZ       | 10.0.30.0/24   | 10.0.30.1           | Reverse Proxy, Site Web, DNS Externe |
+| 40   | DATABASE  | 10.0.40.0/24   | 10.0.40.1           | Bases de données sécurisées        |
+| 100  | MARKET    | 10.0.100.0/24  | 10.0.100.1          | Département Marketing              |
+| 110  | DEV       | 10.0.110.0/24  | 10.0.110.1          | Département Développement          |
+| 120  | ADMIN     | 10.0.120.0/24  | 10.0.120.1          | Direction et Administration        |
+| 130  | FORMATEUR | 10.0.130.0/24  | 10.0.130.1          | Équipe pédagogique                 |
+| 140  | COMPTABLE | 10.0.140.0/24  | 10.0.140.1          | Comptabilité et Finance            |
+| 150  | GUEST     | 10.0.150.0/24  | 10.0.150.1          | Invités (Pas de dossier partagé)   |
 
 ### 3. IP Statiques des Serveurs
 
 | Équipement  | VLAN | Adresse IP   | Rôle                          |
 |-------------|------|--------------|-------------------------------|
-| AD-DC-01    | 20   | 10.20.0.10   | Contrôleur de Domaine & DNS Interne |
-| SRV-MONIT   | 20   | 10.20.0.50   | Zabbix    |
-| REV-PROXY   | 30   | 10.30.0.10   | Nginx/HAProxy (SSL/Portail)   |
-| SRV-WEB     | 30   | 10.30.0.20   | Portail de formation en ligne |
+| AD-DC-01    | 20   | 10.0.20.10   | Contrôleur de Domaine & DNS Interne |
+| SRV-MONIT   | 20   | 10.0.20.50   | Zabbix    |
+| REV-PROXY   | 30   | 10.0.30.10   | Nginx/HAProxy (SSL/Portail)   |
+| SRV-WEB     | 30   | 10.0.30.20   | Portail de formation en ligne |
