@@ -9,4 +9,10 @@ Installation du DNS et de l'active directory domain service
 Configuration pour la promotion du serveur en tant que domain controller
 <img alt="image" src="https://github.com/user-attachments/assets/95df26fd-991e-4d30-a702-b644ae5fffc8" />
 
+Creation de l'OU
+<img alt="Capture d&#39;écran 2026-02-04 094610" src="https://github.com/user-attachments/assets/71b00bee-e4bd-44e3-8362-40f2f3fa97a4" />
+
+Création de staff dans l'OU
+<img alt="image" src="https://github.com/user-attachments/assets/bd1fecfc-a123-42c8-8ee6-c5d0cf7ab0ed" />
+
 
