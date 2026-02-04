@@ -19,6 +19,10 @@ Création de staff dans l'OU, l'OU sert a faire des conteneurs logique
 Création de groupe, ils servent à gérer les droits
 <img alt="image" src="https://github.com/user-attachments/assets/7c02282f-5eb6-4bae-9322-38fcdb4456d3" />
 
+Ajout de l'user Simon fontaine dans le groupe web
+<img alt="image" src="https://github.com/user-attachments/assets/454918aa-2874-43b6-97f1-77da2b30ba81" />
+
+
 
 ---
 
