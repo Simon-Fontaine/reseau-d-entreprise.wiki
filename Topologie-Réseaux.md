@@ -15,7 +15,7 @@ Ce plan d'adressage utilise une structure `10.VLAN.0.x` pour garantir une isolat
 
 | Paramètre       | Valeur              | Source      |
 |-----------------|---------------------|-------------|
-| IP WAN (Firewall) | 193.190.65.85 (ou 86) | Assignation Lab |
+| IP WAN (Firewall) | 193.190.65.83 | Assignation Lab |
 | Passerelle (GW) | 193.190.65.81       |             |
 | Masque          | /29 (255.255.255.248) |         |
 
