@@ -15,6 +15,7 @@ link moi la page documentation AD
 - Monitoring non réalisé car on a eu des problèmes plus important a régler
 - Le trueNas pour l'active directory finit
 - Documentation faites pour le AD et partielle pour le monitoring
+- Mise en place de certificats de zones
 
 
 ## 3) Choix techniques et évolutions notables
