@@ -12,11 +12,26 @@ Configuration pour la promotion du serveur en tant que domain controller
 Creation de l'OU
 <img alt="Capture d&#39;écran 2026-02-04 094610" src="https://github.com/user-attachments/assets/71b00bee-e4bd-44e3-8362-40f2f3fa97a4" />
 
-Création de staff dans l'OU
+Création de staff dans l'OU, l'OU sert a faire des conteneurs logique
 <img alt="image" src="https://github.com/user-attachments/assets/bd1fecfc-a123-42c8-8ee6-c5d0cf7ab0ed" />
 
-Création de groupe global
+Création de groupe, ils servent à gérer les droits
 <img alt="image" src="https://github.com/user-attachments/assets/7c02282f-5eb6-4bae-9322-38fcdb4456d3" />
+
+
+---
+
+Creation du deuxieme AD
+
+<img alt="image" src="https://github.com/user-attachments/assets/c10015d2-79f7-4afa-9756-14c4b7d13091" />
+
+
+--- Création du Script
+
+<img alt="image" src="https://github.com/user-attachments/assets/f4ef3297-cbb7-4382-b5ba-7782dcc5be50" />
+
+
+
 
 
 
