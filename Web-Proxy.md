@@ -2,6 +2,16 @@ Voici le rendu de notre site web de cours de langue
 
 le site web sera hebérgé dans la dmz et accessible a l'ip 10.5.0.50
 
+## Infrastructure et virtualisation
+
+Le site web est conteneuriser, un conteneur pour la db et pour le web.
+
+## Sécurité
+- LDAP AD : 
+- Logs : 
+
+## Architecture
+
 Schéma de la base de données su site web
 <img alt="image" src="https://github.com/user-attachments/assets/bc4dddf0-460c-4dc4-9974-0e59c7bdcac5" />
 
