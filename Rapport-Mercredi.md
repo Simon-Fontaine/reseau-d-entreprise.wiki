@@ -9,11 +9,17 @@ link moi la page documentation AD
 - Mise en place du proxy  
 
 ## 2) Travaux réalisés
-- Configuration et finalisation de l’Active Directory  
-- Configuration du script
+- Au moment de la reunion, configuration et finalisation de l’Active Directory( reste le partage de fichiers et script a faire)
+- Rajout d'un 3eme proxmox pour faire des clusters
+- Site web terminé
+- Monitoring non réalisé car on a eu des problèmes plus important a régler
+- Le trueNas pour l'active directory finit
+- Documentation faites pour le AD et partielle pour le monitoring
+
 
 ## 3) Choix techniques et évolutions notables
 - Utilisation de Graylog pour le monitoring
+- TrueNas pour l'active directory
 
 ## 4) Livrables produits / mis à jour (avec emplacement)
 
@@ -22,3 +28,6 @@ link moi la page documentation AD
 
 ## 5) Points de vigilance / incidents rencontrés
 Problèmes de connexion au **DC-01**, nécessitant une réinstallation complète du contrôleur de domaine.
+
+
+Team bulding qui a ressoudé l'équipe
