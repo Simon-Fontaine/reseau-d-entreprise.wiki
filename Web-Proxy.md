@@ -6,10 +6,15 @@ Schéma de la base de données su site web
 <img alt="image" src="https://github.com/user-attachments/assets/bc4dddf0-460c-4dc4-9974-0e59c7bdcac5" />
 
 Voici le rendu du site: 
-- Le theme est modifical en mode dark ou white
+
+Il contient : 
+- Une homepage
+- Page login
+- Le theme est modifiable en mode dark ou white
 - Discussion entre formateurs et apprenant lié pour chaque cours
-- Settings admin
+- Settings
 - Differents cours
+---
 <img alt="image" src="https://github.com/user-attachments/assets/d329a566-d128-4fff-9947-9faefacf80e7" />
 <img alt="image" src="https://github.com/user-attachments/assets/fa92b1c2-4734-4934-a988-e842b8cf4dc8" />
 <img alt="image" src="https://github.com/user-attachments/assets/47022e62-edf5-4559-b7cc-22b19f2dc331" />
