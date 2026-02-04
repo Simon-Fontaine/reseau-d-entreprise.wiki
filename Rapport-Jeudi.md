@@ -1,5 +1,9 @@
 ## 1) Objectif de la journée
 
+- Mise en place de graylog
+- Finir le script et AD
+- 
+
 ## 2) Travaux réalisés 
 
 ## 3) Choix techniques et évolutions notables
