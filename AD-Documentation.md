@@ -1,27 +1,20 @@
 On peut se connecter a au proxmox avec l'ip 10.0.10.100:8006
 
-##LDA
+##LDAP
 
-1. **L'Utilisateur** tape une adresse.
-2. Le **Reverse Proxy** reçoit la requête, gère le HTTPS et redirige vers l'application.
-3. L'**Application** demande au **LDAP** : *"Est-ce que cet utilisateur a le bon mot de passe ?"*.
-4. Tous les composants envoient leurs traces vers **Graylog** pour la surveillance.
+1. L'Utilisateur tape une adresse.
+2. Le Reverse Proxy reçoit la requête, gère le HTTPS et redirige vers l'application.
+3. L'interface demande au LDAP : "Est-ce que cet utilisateur a le bon mot de passe ?".
+4. Ensuite tout est envoyé vers **Graylog** pour la surveillance.
 
 ---
-### 1. Reverse Proxy (Le Portier)
+### LDAP (L'Annuaire)
 
-* **Rôle :** Sécurité, SSL, et redirection.
-* **Outil phare :** Nginx.
-* **Commande de survie (Vérifier la config) :** `nginx -t`
-* **Point clé :** Il évite d'exposer tes serveurs d'applications directement sur Internet.
-
-### 2. LDAP (L'Annuaire)
-
-* **Rôle :** Centraliser les utilisateurs et leurs droits.
-* **Outil phare :** OpenLDAP ou Active Directory.
-* **Vocabulaire :** * `DN` : L'identifiant complet (le chemin).
-* `OU` : Un dossier (ex: Département RH).
-* **Point clé :** Un seul mot de passe pour tous les services de l'entreprise.
+- **Rôle :** Centraliser les utilisateurs et leurs droits.
+- **Outil phare :** Active Directory.
+- **Vocabulaire :** L'identifiant complet (le chemin).
+- `OU` : Un dossier.
+- **Point clé :** Un seul mot de passe pour tous les services de l'entreprise.
 
 ---
 
@@ -29,7 +22,6 @@ On peut se connecter a au proxmox avec l'ip 10.0.10.100:8006
 
 | Techno | Fonction principale | Si elle tombe... |
 | --- | --- | --- |
-| **Reverse Proxy** | Point d'entrée unique | Plus personne n'accède aux sites web. |
 | **LDAP** | Identification | Personne ne peut se connecter (Login impossible). |
 
 ---
