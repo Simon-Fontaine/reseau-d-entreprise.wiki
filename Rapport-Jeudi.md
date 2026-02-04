@@ -2,7 +2,10 @@
 
 - Mise en place de graylog
 - Finir le script et AD
-- 
+- Finir la documentation
+- Sécurité
+- Config pfsense
+
 
 ## 2) Travaux réalisés 
 
