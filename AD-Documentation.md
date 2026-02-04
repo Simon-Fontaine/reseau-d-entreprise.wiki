@@ -25,6 +25,8 @@ Ajout de l'user Simon fontaine dans le groupe web
 Pour les dossiers partagés, on ajoute dans properties => security le groupe qui correspond au dossier, ici Web et on supprime le groupe Users
 <img alt="image" src="https://github.com/user-attachments/assets/1158a49e-1fde-4f65-8a7f-8d72f9fa1a3e" />
 
+Pour faire un cluster avec 2 Active Directory il faut avoir également ADDS (active directory domain services) sur le DC02
+
 
 ---
 
