@@ -40,6 +40,6 @@
 
 ## 5. Web et Proxy
 
-* [X] Rédiger la **documentation Web et Proxy**
-* [ ] Vérifier l’accès via le proxy
-* [ ] Tester le HTTPS et les certificats
+* [X] Rédiger la **documentation site web**
+* [ ] Documentation reverse proxy
+* [ ] Documentation web
