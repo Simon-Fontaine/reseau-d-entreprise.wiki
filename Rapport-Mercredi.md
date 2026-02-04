@@ -1,17 +1,21 @@
+link moi la page documentation AD
+
 ## 1) Objectif de la journée
+- Mettre des règles correctes au pfSense
+- Finir Active Directory  
+- Mise en place de Zabbix  
+- Mise en place du script d’automatisation  
+- Réalisation de la documentation  
+- Mise en place du proxy  
 
-- Mettre des règles correct au pfsense
-- Finir AD
-- Mise en place de zabbix
-- Mise en place du script d'automatisation
-- Réalisation de documentation
-- Mise en place du proxy
-
-## 2) Travaux réalisés 
+## 2) Travaux réalisés
+- Configuration et finalisation de l’Active Directory  
+- Création de la documentation Active Directory :  
+  [Documentation Active Directory](AD-Documentation.md)
 
 ## 3) Choix techniques et évolutions notables
 
 ## 4) Livrables produits / mis à jour (avec emplacement)
 
 ## 5) Points de vigilance / incidents rencontrés
-Problèmes de connexion au DC-01, on a du tout reinstaller.
+Problèmes de connexion au **DC-01**, nécessitant une réinstallation complète du contrôleur de domaine.
