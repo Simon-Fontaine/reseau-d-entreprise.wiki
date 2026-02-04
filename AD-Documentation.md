@@ -13,7 +13,7 @@ Configuration pour la promotion du serveur en tant que domain controller
 Creation de l'OU
 <img alt="Capture d&#39;écran 2026-02-04 094610" src="https://github.com/user-attachments/assets/71b00bee-e4bd-44e3-8362-40f2f3fa97a4" />
 
-Création de staff dans l'OU, l'OU sert a faire des conteneurs logique
+Création de staff dans l'Unité Organisationnelle , l'OU sert a faire des conteneurs logique
 <img alt="image" src="https://github.com/user-attachments/assets/bd1fecfc-a123-42c8-8ee6-c5d0cf7ab0ed" />
 
 Création de groupe, ils servent à gérer les droits
