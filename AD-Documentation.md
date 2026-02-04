@@ -1,6 +1,7 @@
 On peut se connecter a l'AD avec l'ip 10.0.10.100:8006
 
 # Configuration du AD
+## Création du premier AD
 <img alt="image" src="https://github.com/user-attachments/assets/c7a6a7d7-3369-43ac-9ba2-26cbb8835d07" />
 
 Installation du DNS et de l'active directory domain service
@@ -21,12 +22,14 @@ Création de groupe, ils servent à gérer les droits
 
 ---
 
-Creation du deuxieme AD
+## Creation du deuxieme AD
 
 <img alt="image" src="https://github.com/user-attachments/assets/c10015d2-79f7-4afa-9756-14c4b7d13091" />
 
 
---- Création du Script
+--- 
+
+## Création du Script
 
 <img alt="image" src="https://github.com/user-attachments/assets/f4ef3297-cbb7-4382-b5ba-7782dcc5be50" />
 
