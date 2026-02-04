@@ -27,7 +27,7 @@ Pour les dossiers partagés, on ajoute dans properties => security le groupe qui
 
 Pour faire un cluster avec 2 Active Directory il faut avoir également ADDS (active directory domain services) sur le DC02
 
-Une fois que les deux DC ont leur rôles ADDS, on peut les ajouter
+Une fois que les deux DC ont leur rôles ADDS, on peut avoir une configuration de multi controller de domain
 <img alt="image" src="https://github.com/user-attachments/assets/c97f1733-223c-4a4b-aa6b-33dcca001231" />
 
 
