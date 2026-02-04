@@ -14,3 +14,4 @@
 ## 4) Livrables produits / mis à jour (avec emplacement)
 
 ## 5) Points de vigilance / incidents rencontrés
+Problèmes de connexion au DC-01, on a du tout reinstaller.
