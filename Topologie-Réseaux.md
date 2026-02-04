@@ -26,7 +26,7 @@ Ce plan d'adressage utilise une structure `10.VLAN.0.x` pour garantir une isolat
 | VLAN | Nom       | Réseau         | Passerelle (pfSense) | Usage                              |
 |------|-----------|----------------|---------------------|------------------------------------|
 | 10   | MGM       | 10.10.0.0/24   | 10.10.0.1           | Management (Proxmox, Switches)     |
-| 20   | SERVER    | 10.20.0.0/24   | 10.20.0.1           | AD, LDAP, Mail, DNS Interne        |
+| 20   | SERVER    | 10.20.0.0/24   | 10.20.0.1           | AD, LDAP, DNS Interne        |
 | 30   | DMZ       | 10.30.0.0/24   | 10.30.0.1           | Reverse Proxy, Site Web, DNS Externe |
 | 40   | DATABASE  | 10.40.0.0/24   | 10.40.0.1           | Bases de données sécurisées        |
 | 100  | MARKET    | 10.100.0.0/24  | 10.100.0.1          | Département Marketing              |
@@ -41,6 +41,6 @@ Ce plan d'adressage utilise une structure `10.VLAN.0.x` pour garantir une isolat
 | Équipement  | VLAN | Adresse IP   | Rôle                          |
 |-------------|------|--------------|-------------------------------|
 | AD-DC-01    | 20   | 10.20.0.10   | Contrôleur de Domaine & DNS Interne |
-| SRV-MONIT   | 20   | 10.20.0.50   | Zabbix & Syslog Centralisé    |
+| SRV-MONIT   | 20   | 10.20.0.50   | Zabbix    |
 | REV-PROXY   | 30   | 10.30.0.10   | Nginx/HAProxy (SSL/Portail)   |
 | SRV-WEB     | 30   | 10.30.0.20   | Portail de formation en ligne |
