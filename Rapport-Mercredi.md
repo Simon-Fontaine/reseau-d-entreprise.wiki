@@ -1,5 +1,3 @@
-link moi la page documentation AD
-
 ## 1) Objectif de la journée
 - Mettre des règles correctes au pfSense
 - Finir Active Directory  
