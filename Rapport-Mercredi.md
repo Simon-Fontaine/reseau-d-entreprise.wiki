@@ -5,6 +5,7 @@
 - Mise en place de zabbix
 - Mise en place du script d'automatisation
 - Réalisation de documentation
+- Mise en place du proxy
 
 ## 2) Travaux réalisés 
 
