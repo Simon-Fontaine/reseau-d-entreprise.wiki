@@ -1,5 +1,5 @@
 # Certificats
-## Certificats par Zone 
+Nous utilisons un certificat par zone
 
 La stratégie de certification est divisée en deux environnements distincts :
 
