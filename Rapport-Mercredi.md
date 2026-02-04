@@ -10,12 +10,15 @@ link moi la page documentation AD
 
 ## 2) Travaux réalisés
 - Configuration et finalisation de l’Active Directory  
-- Création de la documentation Active Directory :  
-  [Documentation Active Directory](https://github.com/Simon-Fontaine/reseau-d-entreprise/wiki/AD-Documentation)
+- Configuration du script
 
 ## 3) Choix techniques et évolutions notables
+- Utilisation de Graylog pour le monitoring
 
 ## 4) Livrables produits / mis à jour (avec emplacement)
+
+- Création de la documentation Active Directory :  
+  [Documentation Active Directory](https://github.com/Simon-Fontaine/reseau-d-entreprise/wiki/AD-Documentation)
 
 ## 5) Points de vigilance / incidents rencontrés
 Problèmes de connexion au **DC-01**, nécessitant une réinstallation complète du contrôleur de domaine.
