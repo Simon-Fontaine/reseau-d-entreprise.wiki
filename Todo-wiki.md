@@ -12,7 +12,7 @@
 
 * [X] **rapport du Lundi** (A vérifier)
 * [X] **rapport du Mardi** (A vérifier)
-* [ ] **rapport du Mercredi** (A faire et vérifier)
+* [X] **rapport du Mercredi** (A vérifier)
 * [ ] **rapport du Jeudi** (A faire et vérifier)
 * [ ] **rapport du Vendredi** (A faire et vérifier)
 
@@ -20,7 +20,7 @@
 
 ## 2. Infrastructure
 
-* [ ] **Topologie Réseaux et Plan d’adressage** (Faire plan d'adressage)
+* [X] **Topologie Réseaux et Plan d’adressage**
 * [ ] **pfSense** (a faire)
 * [ ] **Certificats et sécurité** ( a faire)
 
@@ -28,18 +28,18 @@
 
 ## 3. Active Directory
 
-* [ ] **documentation Active Directory** (Faire)
+* [X] **documentation Active Directory** ( plus que le script a mettre)
 
 ---
 
 ## 4. Monitoring
 
-* [ ] **documentation Monitoring (Zabbix)** ( Commencer et a finir)
+* [ ] **documentation Monitoring (Graylog)** ( Commencer et a finir)
 
 ---
 
 ## 5. Web et Proxy
 
-* [ ] Rédiger la **documentation Web et Proxy**
+* [X] Rédiger la **documentation Web et Proxy**
 * [ ] Vérifier l’accès via le proxy
 * [ ] Tester le HTTPS et les certificats
