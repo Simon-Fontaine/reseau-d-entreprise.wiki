@@ -11,7 +11,7 @@ link moi la page documentation AD
 ## 2) Travaux réalisés
 - Configuration et finalisation de l’Active Directory  
 - Création de la documentation Active Directory :  
-  [Documentation Active Directory](AD-Documentation.md)
+  [Documentation Active Directory](https://github.com/Simon-Fontaine/reseau-d-entreprise/wiki/AD-Documentation)
 
 ## 3) Choix techniques et évolutions notables
 
