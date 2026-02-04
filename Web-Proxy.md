@@ -12,10 +12,10 @@ Le site web est conteneuriser, un conteneur pour la db et pour le web.
 
 ## Architecture
 
-Schéma de la base de données su site web
+Schéma de la base de données du site web
 <img alt="image" src="https://github.com/user-attachments/assets/bc4dddf0-460c-4dc4-9974-0e59c7bdcac5" />
 
-Voici le rendu du site: 
+## Rendu du site: 
 
 Il contient : 
 - Une homepage
