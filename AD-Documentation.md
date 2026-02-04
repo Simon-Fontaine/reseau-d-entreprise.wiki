@@ -15,4 +15,8 @@ Creation de l'OU
 Création de staff dans l'OU
 <img alt="image" src="https://github.com/user-attachments/assets/bd1fecfc-a123-42c8-8ee6-c5d0cf7ab0ed" />
 
+Création de groupe global
+<img alt="image" src="https://github.com/user-attachments/assets/7c02282f-5eb6-4bae-9322-38fcdb4456d3" />
+
+
 
