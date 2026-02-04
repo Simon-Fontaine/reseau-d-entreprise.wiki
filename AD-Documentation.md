@@ -30,6 +30,10 @@ Pour faire un cluster avec 2 Active Directory il faut avoir également ADDS (act
 Une fois que les deux DC ont leur rôles ADDS, on peut avoir une configuration de multi controller de domain
 <img alt="image" src="https://github.com/user-attachments/assets/c97f1733-223c-4a4b-aa6b-33dcca001231" />
 
+Voici les deux serveurs DC
+<img alt="image" src="https://github.com/user-attachments/assets/89a542ff-67b6-406e-8fd8-02d8160f7a6d" />
+
+
 
 ---
 
