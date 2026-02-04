@@ -1,4 +1,4 @@
-On peut se connecter a l'AD avec l'ip 10.0.10.100:8006
+On peut se connecter a au proxmox avec l'ip 10.0.10.100:8006
 
 # Configuration du AD
 ## Création du premier AD
