@@ -22,6 +22,8 @@ Création de groupe, ils servent à gérer les droits
 Ajout de l'user Simon fontaine dans le groupe web
 <img alt="image" src="https://github.com/user-attachments/assets/454918aa-2874-43b6-97f1-77da2b30ba81" />
 
+Pour le dossier partage
+<img width="1283" height="804" alt="image" src="https://github.com/user-attachments/assets/1158a49e-1fde-4f65-8a7f-8d72f9fa1a3e" />
 
 
 ---
