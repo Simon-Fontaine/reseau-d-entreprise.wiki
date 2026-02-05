@@ -59,10 +59,6 @@ Ajout de pointeur dans le DNS de l'AD vers le TrueNas
 ceci est l'adresse du trueNas, et il y a tout les dossiers qui sont dispo en fonctions du groupes dans lequels on est, web peut accéder a web, direction peut acceder a tout, etc
 <img alt="image" src="https://github.com/user-attachments/assets/f8c9b291-101f-423e-8b74-02188d59bb2b" />
 
-
-
-
-
 ---
 
 ## Creation du deuxieme AD
