@@ -1,4 +1,4 @@
- # Solution de Gestion des Logs : Graylog 
+ # Documentation Graylog
 
 Nous avons choisi **Graylog** comme solution de gestion centralisée des journaux (Log Management) afin de collecter, indexer et analyser en temps réel les événements générés par l'ensemble de notre infrastructure. Cette solution complète notre supervision Zabbix en apportant une visibilité sur le "discours" des machines.
 
