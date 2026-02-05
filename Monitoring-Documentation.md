@@ -4,11 +4,7 @@ Nous avons choisi **Graylog** comme solution de gestion centralisée des journau
 
 ## 1. L'Architecture (La "Stack")
 
-Graylog sera déployé sur une **VM dédiée** (monitoring, en trusted) et s'appuie sur trois composants majeurs travaillant de concert :
-
-1. **Graylog Server** : Le cerveau de la solution. Il reçoit les logs, les traite via des "pipelines" et gère l'interface web (accessible via `http://10.0.60.62`).
-2. **OpenSearch (ou Elasticsearch)** : Le moteur de stockage et de recherche. C'est là que les logs sont indexés pour être retrouvés en un clic grâce à une base de données orientée document.
-3. **MongoDB** : La base de données de configuration. Elle stocke les utilisateurs, les alertes et les tableaux de bord (mais pas les logs eux-mêmes).
+Graylog sera déployé sur une **VM dédiée** (monitoring, en trusted)
 
 ---
 
