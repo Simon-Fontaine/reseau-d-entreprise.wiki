@@ -22,7 +22,7 @@
 
 * [X] **Topologie Réseaux et Plan d’adressage**
 * [ ] **pfSense** (a faire)
-* [ ] **Certificats et sécurité** ( a faire)
+* [X] **Certificats et sécurité**
 
 ---
 
@@ -40,6 +40,5 @@
 
 ## 5. Web et Proxy
 
-* [X] Rédiger la **documentation site web**
-* [ ] Documentation reverse proxy
-* [ ] Documentation web
+* [X] documentation site web
+* [X] Documentation reverse proxy
