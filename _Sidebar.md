@@ -34,5 +34,5 @@
 
 ---
 
-## 5. WEB et Proxy
+## 5. WEB et Reverse Proxy
 - [Documentation](Web-Proxy)
