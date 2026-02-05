@@ -45,8 +45,8 @@ Actuellement, l'infrastructure repose sur une séparation physique des flux via 
 
 ### Note sur l'absence de Proxy
 
-> **Situation actuelle :** L'implémentation d'un serveur proxy (pour les flux sortants du LAN vers Internet) n'a pas été réalisée dans cette phase par manque de temps.
-> **Impact :** Les serveurs internes ont potentiellement un accès direct à Internet (ou aucun accès selon les règles de pare-feu), ce qui limite le contrôle granulaire sur les mises à jour et les exfiltrations de données.
+- **Situation actuelle :** L'implémentation d'un serveur proxy (pour les flux sortants du LAN vers Internet) n'a pas été réalisée dans cette phase par manque de temps.
+- **Impact :** Les serveurs internes ont potentiellement un accès direct à Internet (ou aucun accès selon les règles de pare-feu), ce qui limite le contrôle granulaire sur les mises à jour et les exfiltrations de données.
 
 
 
