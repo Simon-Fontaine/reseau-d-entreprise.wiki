@@ -36,7 +36,7 @@ Il contient :
 
 ## Architecture des Accès (Reverse Proxy)
 
-Actuellement, l'infrastructure repose sur une séparation physique des flux via deux **Reverse Proxies** distincts, afin d'isoler les zones de confiance :
+Actuellement, l'infrastructure repose sur une séparation physique des flux via deux **Reverse Proxy**, afin d'isoler les zones de confiance :
 
 | Composant | Emplacement | Rôle |
 | --- | --- | --- |
