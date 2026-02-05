@@ -34,8 +34,19 @@ Il contient :
 
 ---
 
+## Architecture des Accès (Reverse Proxy)
 
-Nous avons mis en place un Reverse Proxy
+Actuellement, l'infrastructure repose sur une séparation physique des flux via deux **Reverse Proxies** distincts, afin d'isoler les zones de confiance :
+
+| Composant | Emplacement | Rôle |
+| --- | --- | --- |
+| **Reverse Proxy DMZ** | Zone Démilitarisée | Expose le site web externe et protège le serveur d'application des attaques directes depuis Internet. |
+| **Reverse Proxy Interne** | LAN (Réseau local) | Centralise les accès au site interne (Intranet/Outils) et gère la terminaison SSL. |
+
+### Note sur l'absence de Proxy
+
+> **Situation actuelle :** L'implémentation d'un serveur proxy (pour les flux sortants du LAN vers Internet) n'a pas été réalisée dans cette phase par manque de temps.
+> **Impact :** Les serveurs internes ont potentiellement un accès direct à Internet (ou aucun accès selon les règles de pare-feu), ce qui limite le contrôle granulaire sur les mises à jour et les exfiltrations de données.
 
 
 
