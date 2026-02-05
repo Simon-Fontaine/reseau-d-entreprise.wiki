@@ -21,7 +21,7 @@ Pour maîtriser Graylog, il faut comprendre ces quatre piliers :
 
 ## 3. Pourquoi choisir Graylog ? (Comparatif)
 
-| Fonctionnalité | Graylog | ELK Stack (Logstash/Kibana) |
+| Fonctionnalité | Graylog | ELK Stack (Logstash/Kibana, zabbix, locki) |
 | --- | --- | --- |
 | **Facilité** | Interface Web tout-en-un. | Plus complexe (plusieurs outils séparés). |
 | **Alerting** | Inclus nativement (Email, Slack, HTTP). | Souvent payant ou via plugins tiers. |
