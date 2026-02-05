@@ -28,7 +28,7 @@ Aujourd’hui, il n’y avait pas d’éléments majeurs à communiquer, les deu
 
 # Jeudi 05/02
 
-*
+- Mise en place du ipsec
 
 # Vendredi 06/02
 
