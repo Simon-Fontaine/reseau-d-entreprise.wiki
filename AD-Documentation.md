@@ -65,6 +65,13 @@ ceci est l'adresse du trueNas, et il y a tout les dossiers qui sont dispo en fon
 
 <img alt="image" src="https://github.com/user-attachments/assets/c10015d2-79f7-4afa-9756-14c4b7d13091" />
 
+
+---
+
+## TrueNas
+On voit que tous les dossiers ont été crée sur le trueNas et on voit qu'on peut acceder depuis l'ad
+<img alt="image" src="https://github.com/user-attachments/assets/dfc73173-2eae-49dd-8646-dfdf0c4397e0" />
+
 --- 
 
 ## Création du Script
