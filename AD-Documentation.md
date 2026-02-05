@@ -1,6 +1,6 @@
 On peut se connecter a au proxmox avec l'ip 10.0.10.100:8006
 
-##LDAP
+## LDAP
 
 1. L'Utilisateur tape une adresse.
 2. Le Reverse Proxy reçoit la requête, gère le HTTPS et redirige vers l'application.
@@ -51,6 +51,10 @@ Une fois que les deux DC ont leur rôles ADDS, on peut avoir une configuration d
 
 Voici les deux serveurs DC
 <img alt="image" src="https://github.com/user-attachments/assets/89a542ff-67b6-406e-8fd8-02d8160f7a6d" />
+
+Ajout de pointeur dans le DNS de lAD vers le TrueNas
+<img alt="image" src="https://github.com/user-attachments/assets/57f81102-cc7b-463e-812e-d8f0695db1ac" />
+<img alt="image" src="https://github.com/user-attachments/assets/2f307345-2e00-4b99-a41c-723f66496218" />
 
 
 
