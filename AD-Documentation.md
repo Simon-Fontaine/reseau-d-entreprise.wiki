@@ -15,7 +15,7 @@ On peut se connecter a au proxmox avec l'ip 10.0.10.100:8006
 - **Vocabulaire :** L'identifiant complet (le chemin).
 - Unité organisationnelle : Un dossier.
 - **Point clé :** Un seul mot de passe pour tous les services de l'entreprise.
-- ** But : ** l'identification, si elle tombe, personne ne peut se connecter( login impossible).
+- **But :** l'identification, si elle tombe, personne ne peut se connecter( login impossible).
 
 ---
 
