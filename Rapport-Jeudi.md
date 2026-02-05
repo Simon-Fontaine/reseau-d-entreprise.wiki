@@ -4,7 +4,7 @@
 - Finir le script et AD
 - Finir la documentation
 - Sécurité
-- Config pfsense
+- Configurer pfsense avec les bonnes regles firewall
 
 
 ## 2) Travaux réalisés 
