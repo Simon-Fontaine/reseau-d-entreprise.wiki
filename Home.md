@@ -4,6 +4,8 @@ Ce projet d'une semaine consiste à concevoir, installer, configurer et sécuris
 
 L'entreprise doit disposer d'un portail web fonctionnel présentant ses formateurs et ses cours, tout en assurant une connectivité sécurisée entre ses différents sites (sociétés A, B, C et D) qui font partie d'une même multinationale. L'infrastructure repose sur la virtualisation via **Proxmox** et doit intégrer des services essentiels tels qu'un annuaire LDAP/AD, un serveur mail, un pare-feu, et des outils de monitoring.
 
+![Uploading logo.png…]()
+
 ---
 
 # Membres du groupe et rôles
