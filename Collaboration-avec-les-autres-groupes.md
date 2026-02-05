@@ -29,6 +29,7 @@ Aujourd’hui, il n’y avait pas d’éléments majeurs à communiquer, les deu
 # Jeudi 05/02
 
 - Mise en place du ipsec
+- Partage d'information directe, on a fait notre analyse a l'avance.
 
 # Vendredi 06/02
 
