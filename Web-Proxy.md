@@ -7,8 +7,8 @@ le site web sera hebérgé dans la dmz et accessible a l'ip 10.5.0.50
 Le site web est conteneuriser, un conteneur pour la db et pour le web.
 
 ## Sécurité
-- LDAP AD : 
-- Logs : 
+- Mise en place d'un login
+- Utilisation de la librairie auth.js qui assure la création et la validation des tokens, ainsi que la sécurisation des sessions utilisateurs
 
 ## Architecture
 
