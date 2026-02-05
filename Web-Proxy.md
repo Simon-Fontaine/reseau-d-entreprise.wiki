@@ -4,7 +4,7 @@ le site web sera hebérgé dans la dmz et accessible a l'ip 10.5.0.50
 
 ## Infrastructure et virtualisation
 
-Le site web est conteneuriser, un conteneur pour la db et pour le web.
+Le site web est entièrement conteneurisé. L’un pour la base de données et l’autre pour service web, ce qui permet une meilleure isolation des services et une gestion facilitée des déploiements.
 
 ## Sécurité
 - Mise en place d'un login
