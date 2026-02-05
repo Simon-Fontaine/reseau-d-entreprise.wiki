@@ -12,6 +12,7 @@
 - Mise en place de graylog compliqué, on va peut-etre passé sur zabbix
 - Documentation web reverse proxy 
 - TrueNas Configuré totalement
+- Abandon du script pour manque de temps suite a des problèmes rencontré dans le AD
 
 ## 3) Choix techniques et évolutions notables
 
