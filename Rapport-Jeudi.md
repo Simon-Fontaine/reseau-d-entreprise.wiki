@@ -11,6 +11,7 @@
 
 - Mise en place de graylog compliqué, on va peut-etre passé sur zabbix
 - Documentation web reverse proxy 
+- TrueNas Configuré totalement
 
 ## 3) Choix techniques et évolutions notables
 
@@ -18,7 +19,10 @@
 
 ## 4) Livrables produits / mis à jour (avec emplacement)
 
-
+- Création de la documentation Active Directory :  
+  [Documentation Active Directory](https://github.com/Simon-Fontaine/reseau-d-entreprise/wiki/AD-Documentation)
+- Création de la documentation Web et Reverse proxy :  
+  [Documentation Active Directory](https://github.com/Simon-Fontaine/reseau-d-entreprise/wiki/AD-Documentation)
 
 ## 5) Points de vigilance / incidents rencontrés
 
