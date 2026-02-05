@@ -19,6 +19,8 @@ Notre DC-01 est dans la DMZ en read only et notre DC-02 est trusted
 - **Point clé :** Un seul mot de passe pour tous les services de l'entreprise.
 - **But :** l'identification, si elle tombe, personne ne peut se connecter( login impossible).
 
+
+
 ---
 
 # Configuration du AD
@@ -60,6 +62,27 @@ Ajout de pointeur dans le DNS de l'AD vers le TrueNas
 
 ceci est l'adresse du trueNas, et il y a tout les dossiers qui sont dispo en fonctions du groupes dans lequels on est, web peut accéder a web, direction peut acceder a tout, etc
 <img alt="image" src="https://github.com/user-attachments/assets/f8c9b291-101f-423e-8b74-02188d59bb2b" />
+
+
+**Droits d'Accès**
+
+| Dossier              | Équipe Département     | Droits Département | Droits Direction | Droits IT |
+|----------------------|------------------------|--------------------|------------------|-----------|
+| **IT**               | GG_IT                 | Modification       | Lecture         | Total     |
+| **Administratif**    | GG_Administratif      | Modification       | Lecture         | Total     |
+| **Direction**        | GG_Direction          | Modification       | Modification    | Total     |
+| **Secrétariat**      | GG_Secretariat        | Modification       | Lecture         | Total     |
+| **Web**              | GG_Web                | Modification       | Lecture         | Total     |
+| **Invités**          | GG_Invites            | Lecture            | -               | Total     |
+| **Commun**           | Tous (Domain Users)   | Modification       | Modification    | Total     |
+
+**Règles principales :**
+- Chaque département ne voit que son dossier + Commun
+- Direction lit tous les dossiers 
+- IT gère tout
+- Home directory personnel par utilisateur (sauf invités)
+
+**Accès :** `\\10.0.20.51\IT_Doc$` ou `\\10.0.20.51\IT$` 
 
 ---
 
