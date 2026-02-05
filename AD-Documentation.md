@@ -1,5 +1,7 @@
 On peut se connecter a au proxmox avec l'ip 10.0.10.100:8006
 
+Notre DC-01 est dans la DMZ truster et notre DC-02 est
+
 ## LDAP
 
 1. L'Utilisateur tape une adresse.
