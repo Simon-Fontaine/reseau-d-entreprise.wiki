@@ -52,9 +52,14 @@ Une fois que les deux DC ont leur rôles ADDS, on peut avoir une configuration d
 Voici les deux serveurs DC
 <img alt="image" src="https://github.com/user-attachments/assets/89a542ff-67b6-406e-8fd8-02d8160f7a6d" />
 
-Ajout de pointeur dans le DNS de lAD vers le TrueNas
+Ajout de pointeur dans le DNS de l'AD vers le TrueNas
 <img alt="image" src="https://github.com/user-attachments/assets/57f81102-cc7b-463e-812e-d8f0695db1ac" />
 <img alt="image" src="https://github.com/user-attachments/assets/2f307345-2e00-4b99-a41c-723f66496218" />
+
+ceci est l'adresse du trueNas, et il y a tout les dossiers qui sont dispo en fonctions du groupes dans lequels on est, web peut accéder a web, direction peut acceder a tout, etc
+<img alt="image" src="https://github.com/user-attachments/assets/f8c9b291-101f-423e-8b74-02188d59bb2b" />
+
+
 
 
 
