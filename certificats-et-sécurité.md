@@ -12,3 +12,5 @@ Nous utilisons un certificat par zone
 - Certification : Émis par Let's Encrypt. L'utilisation d'une autorité publique permet de bénéficier d'une validation officielle et d'éviter la gestion complexe d'une autorité de certification (CA) interne tout en supprimant les avertissements de sécurité sur les postes de travail.
 
 # Sécurité
+
+Ce point décrit l'ensemble de sécurité mis sur les appareils
