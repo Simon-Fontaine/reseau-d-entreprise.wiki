@@ -44,4 +44,7 @@ Ce plan d'adressage utilise une structure `10.VLAN.0.x` pour garantir une isolat
 | SRV-MONIT   | 20   | 10.0.20.50   | Zabbix    |
 | REV-PROXY   | 30   | 10.0.30.10   | Nginx/(SSL/Portail)   |
 | SRV-WEB     | 30   | 10.0.30.20   | Portail de formation en ligne |
-| SRV-DMZ     | X   | 10.05.0.0/24   | ttt |
+| SRV-DMZ     | X   | 10.05.0.0/24   ||
+
+### 4. Diagramme de flux
+<img alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/c3a55018-4791-4b71-b2de-62c6635c3d27" />
