@@ -16,7 +16,7 @@
 
 ## 3) Choix techniques et évolutions notables
 
-- Utilisation de graylog 
+- Utilisation de graylog, mis en place mais il ne log pas
 
 ## 4) Livrables produits / mis à jour (avec emplacement)
 
