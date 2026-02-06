@@ -17,3 +17,5 @@
 
 
 ## 5) Points de vigilance / incidents rencontrés
+
+Ne pas mettre de mauvaises règles pour impacter l'infra
