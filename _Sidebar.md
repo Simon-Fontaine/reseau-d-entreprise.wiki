@@ -4,7 +4,7 @@
 
 - [Home](Home)
 - [Suivi de projet](Suivi-de-projet)
-- [Collaboration avec les autres groupes](Collaboration-avec-les-autres-groupes)
+- [Collaboration avec le groupe B](Collaboration-avec-les-autres-groupes)
 
 ---
 
