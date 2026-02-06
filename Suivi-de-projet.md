@@ -21,7 +21,7 @@ GitHub est utilisé comme plateforme principale pour la réalisation du rapport 
 
 Une réflexion a été menée concernant la partie développement web du projet. Les technologies suivantes ont été retenues :
 
-- **Frontend** : React  
+- **Frontend** : vue  
 - **Backend** : Express.js  
 
 Ces choix technologiques visent à garantir le développement d’une application moderne, modulaire et facilement maintenable.
