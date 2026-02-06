@@ -4,7 +4,7 @@ Nous avons choisi **Graylog** comme solution de gestion centralisée des journau
 
 ## 1. L'Architecture (La "Stack")
 
-Graylog sera déployé sur une **VM dédiée** (monitoring, en trusted) cependant pour l'instant il ne logs rien car il n'est pas relier a l'infra
+Graylog sera déployé sur une **VM dédiée** (graylog) cependant pour l'instant il ne logs rien car il n'est pas relier a l'infra
 
 ---
 
