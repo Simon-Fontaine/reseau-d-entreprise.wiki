@@ -1,27 +1,16 @@
  # Documentation Graylog
 
-Nous avons choisi **Graylog** comme solution de gestion centralisée des journaux (Log Management) afin de collecter, indexer et analyser en temps réel les événements générés par l'ensemble de notre infrastructure. Cette solution complète notre supervision Zabbix en apportant une visibilité sur le "discours" des machines.
+Nous avons choisi **Graylog** comme solution de gestion centralisée des journaux (Log Management) afin de collecter et analyser en temps réel les événements de l'ensemble de notre infrastructure.
 
 ## 1. L'Architecture (La "Stack")
 
-Graylog sera déployé sur une **VM dédiée** (monitoring, en trusted)
-
----
-
-## 2. Concepts Clés de Fonctionnement
-
-Pour maîtriser le flux de données dans Graylog, nous utilisons quatre piliers technologiques :
-
-* **Inputs (Entrées)** : Les "portes d'entrée". Nous configurons Graylog pour écouter sur des ports spécifiques selon le protocole (ex: UDP 1514 pour Syslog, GELF pour les conteneurs, ou Beats pour les agents Windows/Linux).
-* **Streams (Flux)** : Le tri sélectif. Des règles automatiques envoient les logs dans des catégories logiques (ex: Stream "Sécurité AD" ou Stream "Erreurs Web DMZ").
-* **Extractors & Pipelines** : Le nettoyage et l'enrichissement. Ils permettent de découper un message brut pour en extraire des champs précis (ex: isoler l'adresse IP d'un log Apache pour créer un champ `client_ip` réutilisable).
-* **Dashboards** : La visualisation. Des widgets (graphiques, compteurs, cartes) permettent de surveiller l'état de l'infrastructure d'un coup d'œil.
+Graylog sera déployé sur une **VM dédiée** (monitoring, en trusted) cependant pour l'instant il ne logs rien car il n'est pas relier a l'infra
 
 ---
 
 ## 3. Pourquoi choisir Graylog ? (Comparatif)
 
-Le choix de Graylog face à d'autres solutions (comme la stack ELK ou Loki) s'appuie sur sa simplicité opérationnelle :
+Le choix de Graylog face à d'autres solutions s'appuie sur sa simplicité opérationnelle :
 
 | Fonctionnalité | Graylog | ELK Stack / Loki |
 | --- | --- | --- |
