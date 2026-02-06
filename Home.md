@@ -18,11 +18,11 @@ Nous sommes un groupe de 13 pour l'entreprise **advancedyapping**
 | **Assistant coordinateur de projet** | Girboux Thomas |
 | **Responsable sécurité** | PA, Mertens Théo, Sabaceag Denis, Ladrière Guillaume  |
 | **Responsable services web** | Preat Thomas, Fontaine Simon, Patureau Bastien, Valcke Tristan  |
-| **Responsable infrastructure** | Girboux Thomas, Sabaceag Denis, Arnaud Roquet, Delime Thibault, Ladrière Guillaume, Nzeyimana Akbar |
+| **Responsable infrastructure** | PA, Girboux Thomas, Sabaceag Denis, Arnaud Roquet, Delime Thibault, Ladrière Guillaume, Nzeyimana Akbar |
 | **Responsable rapports** | Amory Hippolyte, Valcke Tristan, Mertens Théo, Nzeyimana Akbar, Ladrière Guillaume |
 | **Responsable ressources informatique** | Arnaud Roquet, PA, Girboux Thomas, Delime Thibault|
 | **Gestionnaire du temps/tâches** | Arnaud Roquet, Delime Thibault  |
-| **Responsable communication intergroupes** | Preat Thomas, Girboux Thomas  |
+| **Responsable communication intergroupes** | Preat Thomas, Girboux Thomas, Amory Hippolyte  |
 | **Responsable du suivi (états des lieux)** | Amory Hippolyte, Valcke Tristan, Nzeyimana Akbar, Ladrière Guillaume |
 | **Responsable photos (+ docu)** | Girboux Thomas, Valcke Tristan, Amory Hippolyte, Nzeyimana Akbar |
 
