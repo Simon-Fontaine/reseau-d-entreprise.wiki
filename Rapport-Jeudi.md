@@ -12,7 +12,9 @@ Le choix principal côté monitoring s’est porté sur Graylog, qui a bien ét�
 
 ## 4) Livrables produits / mis à jour (avec emplacement)
 
-Trois pages de documentation ont été créées et/ou mises à jour. La documentation Active Directory est disponible à l’adresse suivante : https://github.com/Simon-Fontaine/reseau-d-entreprise/wiki/AD-Documentation. La documentation concernant le Web et le reverse proxy est accessible ici : https://github.com/Simon-Fontaine/reseau-d-entreprise/wiki/Web-Reverse-Proxy. Enfin, la documentation liée au monitoring se trouve à cette adresse : https://github.com/Simon-Fontaine/reseau-d-entreprise/wiki/Monitoring-Documentation.
+Trois pages de documentation ont été créées et/ou mises à jour. La documentation Active Directory est disponible à l’adresse suivante : https://github.com/Simon-Fontaine/reseau-d-entreprise/wiki/AD-Documentation. 
+La documentation concernant le Web et le reverse proxy est accessible ici : https://github.com/Simon-Fontaine/reseau-d-entreprise/wiki/Web-Reverse-Proxy. 
+Enfin, la documentation liée au monitoring se trouve à cette adresse : https://github.com/Simon-Fontaine/reseau-d-entreprise/wiki/Monitoring-Documentation.
 
 ## 5) Points de vigilance / incidents rencontrés
 
