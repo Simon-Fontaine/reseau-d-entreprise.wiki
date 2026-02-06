@@ -25,7 +25,7 @@ Le choix de Graylog face à d'autres solutions s'appuie sur sa simplicité opér
 
 L'implémentation de cette solution nous permet de :
 
-* **Centraliser** tous les journaux pour éviter la connexion individuelle sur chaque machine.
+* **Centraliser** : tous les journaux pour éviter la connexion individuelle sur chaque machine.
 * **Corréler les événements** : Faire le lien entre une erreur réseau et une panne applicative.
 * **Investigation (Forensics)** : Rechercher l'origine d'un incident passé avec précision.
 * **Réactivité** : Déclencher des alertes sur des mots-clés critiques (ex: "Unauthorized", "Critical").
