@@ -8,6 +8,7 @@ Le site web est entièrement conteneurisé. L’un pour la base de données et l
 
 ## Sécurité
 - Mise en place d'un login
+- Les mdp sont hashé dans la base de données
 - Utilisation de la librairie auth.js qui assure la création et la validation des tokens, ainsi que la sécurisation des sessions utilisateurs
 
 ## Architecture
