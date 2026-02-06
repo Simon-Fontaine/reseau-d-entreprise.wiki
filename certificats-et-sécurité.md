@@ -14,3 +14,7 @@ Nous utilisons un certificat par zone
 # Sécurité
 
 Ce point décrit l'ensemble de sécurité mis sur les appareils
+
+Les équipements réseau sont sécurisés via l’utilisation du protocole SSH, garantissant le chiffrement des communications et l’authentification des utilisateurs. Le protocole Telnet est désactivé afin d’éviter toute transmission de données en clair.
+
+L’accès distant repose sur des comptes utilisateurs locaux avec mots de passe chiffrés, ainsi que sur la protection du mode privilégié. Seule la version 2 de SSH est autorisée, offrant un niveau de sécurité renforcé.
