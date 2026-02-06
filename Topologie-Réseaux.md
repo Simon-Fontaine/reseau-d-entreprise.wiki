@@ -43,9 +43,9 @@ Ce plan d'adressage utilise une structure `10.VLAN.0.x` pour garantir une isolat
 | AD-DC-01    | DMZ   | 10.5.0.100   | Contrôleur de Domaine & DNS Interne, read-only |
 | AD-DC-02   | Trusted   | 10.0.40.90   | Contrôleur de Domaine |
 | SRV-MONIT   | 20   | 10.0.20.50   | Zabbix    |
-| REV-PROXY   | 30   | 10.0.30.10   | Nginx/(SSL/Portail)   |
+| REV-PROXY   | 30   | 10.0.30.10   | Nginx   |
 | SRV-WEB     | 30   | 10.0.30.20   | Portail de formation en ligne |
-| SRV-DMZ     | X   | 10.05.0.0/24   ||
+| DMZ     | X   | 10.05.0.0/24   ||
 
 ### 4. Diagramme de flux
 <img alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/c3a55018-4791-4b71-b2de-62c6635c3d27" />
