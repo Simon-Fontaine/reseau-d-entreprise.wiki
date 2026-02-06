@@ -33,4 +33,4 @@ Aujourd’hui, il n’y avait pas d’éléments majeurs à communiquer, les deu
 
 # Vendredi 06/02
 
-*
+- Pas de collaboration spécifique aujourd'hui
